@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swarm Optimizer Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <h1>Swarm Optimizer Lab</h1>
+        <p>Particle-swarm search over a rugged cost landscape.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Swarm Size
+          <input id="swarmSize" type="range" min="20" max="120" value="64" />
+          <span id="swarmSizeValue">64</span>
+        </label>
+
+        <label>
+          Inertia
+          <input id="inertia" type="range" min="20" max="95" value="72" />
+          <span id="inertiaValue">0.72</span>
+        </label>
+
+        <label>
+          Learning Rate
+          <input id="learn" type="range" min="10" max="80" value="42" />
+          <span id="learnValue">0.42</span>
+        </label>
+
+        <button id="reset">Reset Swarm</button>
+        <button id="step">Single Step</button>
+        <button id="toggle">Pause</button>
+      </section>
+
+      <canvas id="plot" width="1120" height="640"></canvas>
+      <p id="status">Running optimization...</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

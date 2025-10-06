@@ -1,0 +1,81 @@
+:root {
+  --bg0: #061018;
+  --bg1: #102436;
+  --panel: #13293e;
+  --line: #335b7d;
+  --text: #ddf2ff;
+  --muted: #9fc2db;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(1000px 640px at 10% -10%, #1f4362 0%, transparent 45%),
+    linear-gradient(150deg, var(--bg0), var(--bg1));
+}
+
+.shell {
+  width: min(1220px, 95vw);
+  margin: 1.1rem auto 2rem;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+
+header p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: end;
+  margin: 1rem 0;
+  padding: 0.9rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: color-mix(in oklab, var(--panel) 86%, black);
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 150px;
+  font-size: 0.9rem;
+}
+
+input,
+button {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #0f2234;
+  color: var(--text);
+  padding: 0.5rem 0.65rem;
+}
+
+button {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #050f19, #07131f);
+}
+
+#status {
+  color: var(--muted);
+  margin-top: 0.55rem;
+}
